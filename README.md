@@ -4,9 +4,9 @@
 <p align="center"><a href="#how-to-start"><strong>Get started</strong></a> · <a href="#for-humans">For humans</a> · <a href="#for-agents">For agents</a> · <a href="references/privacy.md">Privacy</a></p>
 <p align="center"><a href="references/verification.md"><img src="https://img.shields.io/badge/tested_on-Linux-355c60" alt="Tested on Linux"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-355c60" alt="MIT license"></a></p>
 
-> **Example lookup**  
-> **You:** Search my Prompt Ledger for “backup options.”  
-> **Matching prompt:** “Compare the two backup options before we buy anything.”
+> **Example lookup: 2026 in review**
+>
+> **You:** What did we work on together in 2026? Go through my saved prompts, group them by project, and summarize the year. Include the one-offs I might have forgotten.
 
 ## For humans
 
@@ -16,7 +16,7 @@ Prompt Ledger remembers **what you asked Hermes**, even after Hermes shortens th
 
 ### What does that look like?
 
-In the example above, the recorder was on when you asked about backup options. Months later, Hermes can still show you the original wording and when it was saved. Search for words you remember typing: “backup options” matches; “storage plans” does not.
+For a year in review, start with the dates the prompts were saved. You don’t have to remember a project name or have typed “2026” in the prompt. Hermes can use those entries to piece together what you asked about and when you returned to it. The ledger only covers prompts it recorded: a request to build something is a lead, not proof it shipped. To confirm an outcome, check the resulting work.
 
 ### What gets saved?
 
