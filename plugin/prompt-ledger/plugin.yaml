@@ -1,0 +1,5 @@
+name: prompt-ledger
+version: 0.1.0
+description: Opt-in local user-turn ledger with provenance.
+provides_hooks:
+  - pre_llm_call
