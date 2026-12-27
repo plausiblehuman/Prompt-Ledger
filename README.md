@@ -10,9 +10,9 @@
 
 ## For humans
 
-Prompt Ledger remembers **what you asked Hermes**, even after Hermes shortens the conversation or you delete the chat. It keeps a separate, searchable file on the computer that runs Hermes. It doesn’t save the answer or the work Hermes produced.
+Prompt Ledger has two parts. **The plugin records** new prompts as you send them, but only after you turn recording on. **The skill helps you find them later:** it teaches Hermes how to search those saved prompts when you ask a question in plain English. Installing the skill does **not** turn on the recorder or import old chats.
 
-**The plugin writes the log. The skill helps you search it.** You need the plugin to record new prompts. Downloading this project or installing the skill does **not** turn recording on.
+The plugin saves what you asked, not Hermes’s replies or the work it produced. It keeps the ledger in a separate file on the computer that runs Hermes, so your saved prompts are still searchable even if Hermes shortens the conversation or you delete the chat.
 
 ### What does that look like?
 
