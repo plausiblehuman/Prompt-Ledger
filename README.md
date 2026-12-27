@@ -1,6 +1,12 @@
-# Prompt Ledger
+<p align="center"><img src="docs/ledger-mark.svg" width="88" height="88" alt=""></p>
+<h1 align="center">Prompt Ledger</h1>
+<p align="center"><strong>Find what you asked Hermes, even after the chat is gone.</strong></p>
+<p align="center"><a href="#how-to-start"><strong>Get started</strong></a> · <a href="#for-humans">For humans</a> · <a href="#for-agents">For agents</a> · <a href="references/privacy.md">Privacy</a></p>
+<p align="center"><a href="references/verification.md"><img src="https://img.shields.io/badge/tested_on-Linux-355c60" alt="Tested on Linux"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-355c60" alt="MIT license"></a></p>
 
-[For humans](#for-humans) · [For agents](#for-agents)
+> **Example lookup**  
+> **You:** Search my Prompt Ledger for “backup options.”  
+> **Matching prompt:** “Compare the two backup options before we buy anything.”
 
 ## For humans
 
@@ -10,11 +16,7 @@ Prompt Ledger remembers **what you asked Hermes**, even after Hermes shortens th
 
 ### What does that look like?
 
-Suppose you tell Hermes: “Compare the two backup options before we buy anything.” If recording is on, the plugin saves that message. Months later, even if the chat is gone, you can ask:
-
-> Search my Prompt Ledger for “backup options.” What did I ask?
-
-Hermes can show you the matching prompt and when it was saved. Use words you remember typing: the ledger matches text, not ideas. Searching for “storage plans” won’t find “backup options.”
+In the example above, the recorder was on when you asked about backup options. Months later, Hermes can still show you the original wording and when it was saved. Search for words you remember typing: “backup options” matches; “storage plans” does not.
 
 ### What gets saved?
 
