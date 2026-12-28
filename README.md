@@ -12,6 +12,8 @@
 
 Prompt Ledger has two parts. **The plugin records** new prompts as you send them, but only after you turn recording on. **The skill helps you find them later:** it teaches Hermes how to search those saved prompts when you ask a question in plain English. Installing the skill does **not** turn on the recorder or import old chats.
 
+**After installing this plugin from Hermes Marketplace (or however you choose to install it), ask your agent to install the related skill and turn on prompt recording.**
+
 The plugin saves what you asked, not Hermes’s replies or the work it produced. It keeps the ledger in a separate file on the computer that runs Hermes, so your saved prompts are still searchable even if Hermes shortens the conversation or you delete the chat.
 
 ### What does that look like?
