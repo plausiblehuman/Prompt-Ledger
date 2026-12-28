@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/ledger-mark.svg" width="88" height="88" alt=""></p>
+<p align="center"><img src="docs/marketplace-banner.png" width="800" alt="Prompt Ledger — Hermes plugin by PlausibleHuman"></p>
 <h1 align="center">Prompt Ledger</h1>
 <p align="center"><strong>Find what you asked Hermes, even after the chat is gone.</strong></p>
 <p align="center"><a href="#how-to-start"><strong>Get started</strong></a> · <a href="#for-humans">For humans</a> · <a href="#for-agents">For agents</a> · <a href="references/privacy.md">Privacy</a></p>
